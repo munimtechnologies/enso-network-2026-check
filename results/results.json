@@ -1,0 +1,61 @@
+{
+ "project": "enso-network-2026-check",
+ "version": "0.1.0",
+ "data_snapshot": "2026-11-29",
+ "data_source": "NOAA CPC oni.ascii.txt (ONI v5, ERSSTv5) and RONI.ascii.txt, read 2026-11-29",
+ "oni_2026": {
+  "episodes": [
+   {"start": "AMJ 2026", "start_year": 2026, "end": "ASO 2026", "length": 5, "peak": 2.46, "meets_definition": true, "still_running": true}
+  ],
+  "onset_2026": true,
+  "last_season": "ASO 2026"
+ },
+ "roni_2026": {
+  "episodes": [
+   {"start": "MJJ 2026", "start_year": 2026, "end": "ASO 2026", "length": 4, "peak": 1.97, "meets_definition": false, "still_running": true}
+  ],
+  "onset_2026_meets_definition_yet": false,
+  "note": "RONI needs SON 2026 (due early December 2026) for a fifth season"
+ },
+ "oni_2023_control": {
+  "episodes": [
+   {"start": "MJJ 2023", "start_year": 2023, "end": "MAM 2024", "length": 11, "peak": 1.99, "meets_definition": true, "still_running": false}
+  ],
+  "onset_2023": true
+ },
+ "onset_2026": {
+  "network_ncep": {"p_onset": 0.085714, "categorical_call": "no El Nino", "grade": "MISSED", "brier": 0.835918, "quote": "absence of an El Nino in 2026 with 32/35 = 91.4% probability (NCEP Reanalysis 1, the original method of the real-time record)"},
+  "network_era5_liberal": {"p_onset": 0.8125, "categorical_call": "El Nino", "grade": "HIT", "brier": 0.035156, "quote": "ERA5 variant, partial threshold crossing, liberal reading 13/16 = 81.25% onset (new in 2026, not part of the real-time record)"},
+  "syssampen": {"p_onset": 0.714286, "categorical_call": "El Nino", "grade": "HIT", "brier": 0.081633, "quote": "complexity (SysSampEn) method: onset with 71.4% probability (10 of 14 analogous cases)"},
+  "combined": {"p_onset": 0.375, "categorical_call": "no El Nino", "grade": "MISSED", "brier": 0.390625, "quote": "combined forecast: El Nino 37.5%, neutral 44.3%, La Nina 18.2% (NDJ 2026/27)"},
+  "climatology": {"p_onset": 0.266667, "brier": 0.537778}
+ },
+ "magnitude_2026": {
+  "forecast": 0.84,
+  "sigma": 0.36,
+  "quote": "if an El Nino develops in 2026 ... a weaker event with a magnitude of 0.84+-0.36 C",
+  "peak_oni_so_far": 2.46,
+  "peak_roni_so_far": 1.97,
+  "z_min_oni": 4.5,
+  "z_min_roni": 3.1389,
+  "rule": "CONSISTENT if the observed peak is within 2 sigma of the forecast (our reading)",
+  "grade": "MISSED",
+  "grade_roni": "MISSED"
+ },
+ "magnitude_2023": {
+  "forecast": 1.49,
+  "sigma": 0.37,
+  "quote": "2023 forecast 1.49+-0.37 C; the authors report the observed magnitude as 2.0 C",
+  "peak_oni": 1.99,
+  "z": 1.3514
+ },
+ "realtime_record": {
+  "control_2012_2023": {"years": "2012-2023", "n_years": 12, "events": 3, "non_events": 9, "hits": 3, "misses": 0, "false_alarms": 1, "correct": 11, "predictive_power": 0.888889, "q": "12/43", "configurations": [[3, 0], [3, 1]], "p": 0.0051266},
+  "control_2012_2023_improved": {"years": "2012-2023", "n_years": 12, "events": 3, "non_events": 9, "hits": 3, "misses": 0, "false_alarms": 0, "correct": 12, "predictive_power": 1.0, "q": "12/43", "configurations": [[3, 0]], "p": 0.0011433},
+  "control_2012_2025": {"years": "2012-2025", "n_years": 14, "events": 3, "non_events": 11, "hits": 3, "misses": 0, "false_alarms": 1, "correct": 13, "predictive_power": 0.909091, "q": "4/15", "configurations": [[3, 0], [3, 1]], "p": 0.0031275},
+  "updated_2012_2026": {"years": "2012-2026", "n_years": 15, "events": 4, "non_events": 11, "hits": 3, "misses": 1, "false_alarms": 1, "correct": 13, "predictive_power": 0.659091, "q": "13/46", "configurations": [[3, 0], [3, 1], [4, 0], [4, 1], [4, 2], [4, 3]], "p": 0.0129052},
+  "updated_2012_2026_q_unchanged": {"years": "2012-2026", "n_years": 15, "events": 4, "non_events": 11, "hits": 3, "misses": 1, "false_alarms": 1, "correct": 13, "predictive_power": 0.659091, "q": "4/15", "configurations": [[3, 0], [3, 1], [4, 0], [4, 1], [4, 2], [4, 3]], "p": 0.0125443},
+  "published": {"control_2012_2023": 0.0051, "control_2012_2023_improved": 0.0011, "control_2012_2025": 0.0031}
+ },
+ "context_aso_oni": {"1965": 1.55, "1972": 1.49, "1982": 1.45, "1997": 2.04, "2015": 2.02, "2023": 1.5, "2026": 2.46}
+}
