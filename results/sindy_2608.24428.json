@@ -1,0 +1,57 @@
+{
+ "forecast_source": "Beron-Vera 2026, arXiv:2608.24428v1, Eq. 7, closed loop from July 2026",
+ "data": "NOAA CPC detrend.nino34.ascii.txt (the file the paper links), ANOM column, read 2026-11-29",
+ "init_month": "2026-07",
+ "init_value": 1.78,
+ "inputs_used": {
+  "2026-07": 1.78,
+  "2026-06": 1.47,
+  "2026-04": 0.43,
+  "2026-03": 0.03
+ },
+ "months": [
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "forecast": [
+  1.829,
+  1.8079,
+  1.7149
+ ],
+ "observed": [
+  2.17,
+  2.55,
+  2.68
+ ],
+ "error_obs_minus_forecast": [
+  0.341,
+  0.7421,
+  0.9651
+ ],
+ "error_in_paper_hindcast_rmse": [
+  1.0725,
+  1.5176,
+  1.4848
+ ],
+ "one_sided_p_october": 0.0688,
+ "change_jul_to_oct": {
+  "forecast": -0.0651,
+  "observed": 0.9
+ },
+ "rmse_3_months": {
+  "sindy": 0.73,
+  "persistence": 0.72,
+  "climatology": 2.4761,
+  "paper_hindcast_combined": 0.5042
+ },
+ "positive_control_shape_matches_paper_text": {
+  "aug_sep_within_0.1_of_july": true,
+  "october_below_september": true
+ },
+ "grades": {
+  "direction": "MISSED",
+  "all_errors_exceed_hindcast_rmse": true,
+  "skill_vs_persistence": "NO_BETTER_THAN_PERSISTENCE"
+ }
+}

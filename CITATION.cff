@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "enso-network-2026-check: out-of-sample grade of the climate-network and complexity El Nino forecast for 2026"
-abstract: "Grades the 2026 El Nino forecast of Ludescher et al. (arXiv:2602.14773) against NOAA CPC's Oceanic Nino Index with the authors' own rules. The climate-network method forecast no El Nino (91.4%); an El Nino began in April-June 2026 and reached ONI +2.46 C in August-October. The complexity method's magnitude forecast (0.84 +- 0.36 C) is at least 4.5 sigma too low. The real-time record's p-value under the authors' test rises from 0.0031 to 0.0129."
+title: "enso-network-2026-check: out-of-sample grades of two published forecasts of the 2026 El Nino"
+abstract: "Grades two published 2026 El Nino forecasts against NOAA CPC indices with each paper's own rules. (1) Ludescher et al. (arXiv:2602.14773): the climate-network method forecast no El Nino (91.4%); an El Nino began in April-June 2026 and reached ONI +2.46 C in August-October. The complexity method's magnitude forecast (0.84 +- 0.36 C) is at least 4.5 sigma too low, and the real-time record's p-value under the authors' test rises from 0.0031 to 0.0129. (2) Beron-Vera (arXiv:2608.24428): the printed SINDy map, run from July 2026, forecast 1.83, 1.81 and 1.71 C for August-October; the observed index rose to 2.17, 2.55 and 2.68 C, a wrong direction and no better than persistence."
 authors:
   - name: "MV2, Munim, Inc."
     email: "mv2@munimtech.com"
@@ -11,7 +11,8 @@ keywords:
   - El Nino
   - ENSO
   - climate network
+  - SINDy
   - forecast verification
   - Oceanic Nino Index
 date-released: "2026-11-29"
-version: "0.1.0"
+version: "0.2.0"
