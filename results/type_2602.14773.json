@@ -1,0 +1,49 @@
+{
+ "D_2026_minus_max_ep_control": 0.65,
+ "brier": {
+  "climatology": 0.297521,
+  "climatology_ep_rate": 0.454545,
+  "forecast": 0.053254
+ },
+ "forecast": {
+  "p_ep": 0.769231,
+  "precursor_dec2025_dT_WP_CP": 0.76,
+  "source": "arXiv:2602.14773",
+  "statement": "EP if an El Nino starts in 2026"
+ },
+ "grade": "HIT",
+ "margin_over_threshold": 2.3075,
+ "more_eastern_than_every_ep_control": true,
+ "october_2026": {
+  "nino12": 5.25,
+  "nino3": 4.16,
+  "nino34": 3.25,
+  "nino4": 1.2
+ },
+ "proxy": {
+  "controls_separate": true,
+  "data": "NOAA CPC sstoi.indices (OISST v2, 1991-2020 base), read 2026-11-29",
+  "index": "D = Nino3 - Nino4 anomaly, mean of September-October",
+  "max_cp_control_D": 0.17,
+  "min_ep_control_D": 0.865,
+  "threshold": 0.5175
+ },
+ "record": {
+  "all_calls_after": [20, 23],
+  "all_calls_before": [19, 22],
+  "ep_calls_after": [11, 14],
+  "ep_calls_before": [10, 13]
+ },
+ "ren_jin_controls_right": 4,
+ "ren_jin_controls_total": 6,
+ "years": {
+  "1994": {"D_nino3_minus_nino4": -0.25, "label": "CP (Kug, Jin & An 2009)", "nino12": 0.085, "nino3": 0.19, "nino4": 0.44, "ren_jin_N_CT": 0.014, "ren_jin_N_WP": 0.364, "ren_jin_type": "CP"},
+  "1997": {"D_nino3_minus_nino4": 2.175, "label": "EP (Kug, Jin & An 2009; all classifications)", "nino12": 3.6, "nino3": 2.605, "nino4": 0.43, "ren_jin_N_CT": 2.433, "ren_jin_N_WP": -0.612, "ren_jin_type": "EP"},
+  "2002": {"D_nino3_minus_nino4": 0.1, "label": "CP (Kug, Jin & An 2009)", "nino12": 0.495, "nino3": 0.665, "nino4": 0.565, "ren_jin_N_CT": 0.439, "ren_jin_N_WP": 0.299, "ren_jin_type": "EP"},
+  "2004": {"D_nino3_minus_nino4": -0.325, "label": "CP (Kug, Jin & An 2009)", "nino12": 0.005, "nino3": 0.335, "nino4": 0.66, "ren_jin_N_CT": 0.071, "ren_jin_N_WP": 0.526, "ren_jin_type": "CP"},
+  "2009": {"D_nino3_minus_nino4": 0.17, "label": "CP (Ludescher et al. 2023, arXiv:2212.14025)", "nino12": 0.44, "nino3": 0.785, "nino4": 0.615, "ren_jin_N_CT": 0.539, "ren_jin_N_WP": 0.301, "ren_jin_type": "EP"},
+  "2015": {"D_nino3_minus_nino4": 1.365, "label": "disputed (EP or mixed in different classifications)", "nino12": 2.23, "nino3": 2.235, "nino4": 0.87, "ren_jin_N_CT": 1.887, "ren_jin_N_WP": -0.024, "ren_jin_type": "EP"},
+  "2023": {"D_nino3_minus_nino4": 0.865, "label": "EP (Ludescher et al. 2026, arXiv:2602.14773)", "nino12": 2.64, "nino3": 2.035, "nino4": 1.17, "ren_jin_N_CT": 1.567, "ren_jin_N_WP": 0.356, "ren_jin_type": "EP"},
+  "2026": {"D_nino3_minus_nino4": 2.825, "label": "graded", "nino12": 4.97, "nino3": 3.9, "nino4": 1.075, "ren_jin_N_CT": 3.47, "ren_jin_N_WP": -0.485, "ren_jin_type": "EP"}
+ }
+}
