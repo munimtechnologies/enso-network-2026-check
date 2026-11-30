@@ -1,0 +1,55 @@
+{
+ "A": {
+  "first_month_above_2_ersst": "2026-08",
+  "first_month_above_2_oisst": "2026-07",
+  "first_month_above_2_oisst_nino3": "2026-07",
+  "grade": "HIT",
+  "max_ersst": 2.68,
+  "max_oisst": 3.25,
+  "months_available": [9, 10],
+  "rule": "Nino3.4 > +2.0 C in some month of Sep-Dec 2026 on both ERSST and OISST"
+ },
+ "B": {
+  "diff_ersst": -0.32,
+  "diff_oisst": 0.25,
+  "grade": "CONSISTENT",
+  "october_ersst": 2.68,
+  "october_oisst": 3.25,
+  "rule": "October 2026 Nino3.4 within 0.5 C of 3.0 C on both datasets"
+ },
+ "context_other_forecasts": {
+  "beron_vera_2026_sindy_october_C": 1.7149,
+  "ludescher_2026_magnitude_C": 0.84,
+  "ludescher_2026_magnitude_sigma_C": 0.36
+ },
+ "data": {
+  "ersst": "NOAA CPC detrend.nino34.ascii.txt (ERSSTv5), read 2026-11-29",
+  "oisst": "NOAA CPC sstoi.indices (OISSTv2, 1991-2020 base), read 2026-11-29"
+ },
+ "nino34_2026": {
+  "ersst": [[1, -0.52], [2, -0.11], [3, 0.03], [4, 0.43], [5, 0.94], [6, 1.47], [7, 1.78], [8, 2.17], [9, 2.55], [10, 2.68]],
+  "oisst": [[1, -0.54], [2, -0.2], [3, 0.03], [4, 0.47], [5, 0.94], [6, 1.55], [7, 2.03], [8, 2.52], [9, 2.84], [10, 3.25]]
+ },
+ "nino34_at_initial_state": {
+  "ersst_2026_03": 0.03,
+  "ersst_2026_04": 0.43,
+  "oisst_2026_03": 0.03,
+  "oisst_2026_04": 0.47
+ },
+ "paper": "Wang, Widlansky, Stuecker, Zhao & Jin 2026, Geophysical Research Letters (published 2026-04-14)",
+ "pre_registered": false,
+ "statements": {
+  "A": {
+   "initial_state": "2026-03",
+   "published": "2026-04-20",
+   "source": "https://www.soest.hawaii.edu/soestwp/announce/news/simple-model-forecasts-el-nino-strong-event-ahead/",
+   "text": "strong El Nino, more than 2 C warmer than normal over the equatorial eastern Pacific, toward the end of this year"
+  },
+  "B": {
+   "initial_state": "2026-04",
+   "published": "2026-06-11",
+   "source": "https://usclivar.org/research-highlights/simple-ocean-based-model-shows-el-nino-forecast-skill-points-strong-event-ahead",
+   "text": "strong El Nino, up to 3 C warmer than normal over the equatorial eastern Pacific, toward the end of this year (figure: forecast for October 2026)"
+  }
+ }
+}

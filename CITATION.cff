@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "enso-network-2026-check: out-of-sample grades of two published forecasts of the 2026 El Nino"
-abstract: "Grades two published 2026 El Nino forecasts against NOAA CPC indices with each paper's own rules. (1) Ludescher et al. (arXiv:2602.14773): the climate-network method forecast no El Nino (91.4%); an El Nino began in April-June 2026 and reached ONI +2.46 C in August-October. The complexity method's onset call was right but its magnitude forecast (0.84 +- 0.36 C) is at least 4.5 sigma too low, and the real-time record's p-value under the authors' test rises from 0.0031 to 0.0129. The paper's type forecast (Eastern Pacific, 76.9%) was right: September-October Nino3 minus Nino4 is +2.83 C, above every labelled control including 1997. (2) Beron-Vera (arXiv:2608.24428): the printed SINDy map, run from July 2026, forecast 1.83, 1.81 and 1.71 C for August-October; the observed index rose to 2.17, 2.55 and 2.68 C, a wrong direction and no better than persistence."
+title: "enso-network-2026-check: out-of-sample grades of three published forecasts of the 2026 El Nino"
+abstract: "Grades three published 2026 El Nino forecasts against NOAA CPC indices with each forecast's own rules or words. (1) Ludescher et al. (arXiv:2602.14773): the climate-network method forecast no El Nino (91.4%); an El Nino began in April-June 2026 and reached ONI +2.46 C in August-October. The complexity method's onset call was right but its magnitude forecast (0.84 +- 0.36 C) is at least 4.5 sigma too low, and the real-time record's p-value under the authors' test rises from 0.0031 to 0.0129. The paper's type forecast (Eastern Pacific, 76.9%) was right. (2) Beron-Vera (arXiv:2608.24428): the printed SINDy map, run from July 2026, forecast 1.83, 1.81 and 1.71 C for August-October; the observed index rose to 2.17, 2.55 and 2.68 C. (3) Wang et al. 2026 (GRL), Wyrtki-CSLIM: from the neutral March 2026 state it called a strong El Nino more than 2 C above normal by year end; Nino-3.4 reached 2.68 C (ERSSTv5) and 3.25 C (OISST) in October, a hit."
 authors:
   - name: "MV2, Munim, Inc."
     email: "mv2@munimtech.com"
@@ -12,8 +12,9 @@ keywords:
   - ENSO
   - climate network
   - SINDy
+  - linear inverse model
   - El Nino type
   - forecast verification
   - Oceanic Nino Index
-date-released: "2026-11-29"
-version: "0.3.0"
+date-released: "2026-11-30"
+version: "0.4.0"
